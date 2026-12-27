@@ -1,16 +1,27 @@
-## Hi there 👋
+# Dhanush S — Cybersecurity, DFIR & FinTech Risk Portfolio
 
-<!--
-**dhanush1276/dhanush1276** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Aspiring Cybersecurity & Risk Analyst | SOC, DFIR & FinTech Security | M.Sc. Cyber Forensics & Information Security**  
+📍 Tamil Nadu, India (Relocating to Chennai in April 2027) | 🔗 [github.com/dhanush1276](https://github.com/dhanush1276)
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Professional Statement
+I am an aspiring cybersecurity and Digital Forensics & Incident Response (DFIR) analyst focused on protecting financial systems, customer data, and enterprise infrastructure. With a **B.Sc. in Forensic Science** (First Class, 7.25 CGPA) from Kristu Jayanti Deemed to be University and ongoing postgraduate studies in **M.Sc. Cyber Forensics and Information Security** (Batch A26) at the University of Madras (IDE), I bring an investigative, evidence-first mindset to security operations.
+
+Currently working as a full-time **Intern (Junior Relationship Executive)** at **Muthoot Finance** (Chinnalapatti 1st Branch), I handle daily KYC verification, cash and cheque operations, bank coordination, and compliance workflows—giving me hands-on exposure to how financial institutions verify identity, enforce internal controls, and prevent operational fraud. My goal is to bridge **financial compliance discipline** with **technical threat detection and incident response** in a SOC, DFIR, or FinTech risk and security role.
+
+### Core Principles
+* **Integrity & Accountability:** Protecting personally identifiable information (PII) and financial records with strict adherence to ethical and regulatory standards.
+* **Evidence-Driven Analysis:** Approaching alerts, logs, and incidents with forensic rigor—separating root cause from noise.
+* **Continuous Growth:** Actively building practical defensive skills through open-source labs and structured security frameworks while preparing for CompTIA Security+ and BTL1/CHFI.
+
+### Technical Toolkit & Focus Areas
+* **Digital Forensics & Analysis:** FTK Imager, Autopsy, HashCalc, Wireshark
+* **Network & Web Security:** Nmap, Burp Suite, VirtualBox
+* **Labs & Learning:** Google Cybersecurity Professional Certificate (Coursera), TryHackMe, LetsDefend
+* **Languages:** English, Tamil, Kannada, Hindi (basic communication)
+
+---
+
+### Portfolio Projects
+ --- uploading soon
