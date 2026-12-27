@@ -16,9 +16,10 @@ Currently working as a full-time **Intern (Junior Relationship Executive)** at *
 * **Continuous Growth:** Actively building practical defensive skills through open-source labs and structured security frameworks while preparing for CompTIA Security+ and BTL1/CHFI.
 
 ### Technical Toolkit & Focus Areas
-* **Digital Forensics & Analysis:** FTK Imager, Autopsy "Currently Learning", HashCalc, Wireshark
-* **Network & Web Security:** Nmap, Burp Suite, VirtualBox "Currently Learning"
-* **Labs & Learning:** Google Cybersecurity Professional Certificate (Coursera), TryHackMe, LetsDefend
+* **Familiar / Hands-On (Forensics & Network Basics):** FTK, FTK Imager, Autopsy, Wireshark, HashCalc
+* **Currently Learning & Practicing:** Linux, SQL, Python, Splunk / Wazuh, Burp Suite
+* **Labs & Learning Platforms:** Google Cybersecurity Professional Certificate (Coursera), TryHackMe, LetsDefend
+
 * **Languages:** English, Tamil, Kannada, Hindi (basic communication)
 
 ---
