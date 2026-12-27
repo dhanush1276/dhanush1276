@@ -6,7 +6,7 @@
 ---
 
 ### Professional Statement
-I am an aspiring cybersecurity and Digital Forensics & Incident Response (DFIR) analyst focused on protecting financial systems, customer data, and enterprise infrastructure. With a **B.Sc. in Forensic Science** (First Class, 7.25 CGPA) from Kristu Jayanti Deemed to be University and ongoing postgraduate studies in **M.Sc. Cyber Forensics and Information Security** (Batch A26) at the University of Madras (IDE), I bring an investigative, evidence-first mindset to security operations.
+I am an aspiring cybersecurity and Digital Forensics & Incident Response (DFIR) analyst focused on protecting financial systems, customer data, and enterprise infrastructure. With a **B.Sc. in Forensic Science** from Kristu Jayanti Deemed to be University and ongoing postgraduate studies in **M.Sc. Cyber Forensics and Information Security** (Batch A26) at the University of Madras (IDE), I bring an investigative, evidence-first mindset to security operations.
 
 Currently working as a full-time **Intern (Junior Relationship Executive)** at **Muthoot Finance** (Chinnalapatti 1st Branch), I handle daily KYC verification, cash and cheque operations, bank coordination, and compliance workflows—giving me hands-on exposure to how financial institutions verify identity, enforce internal controls, and prevent operational fraud. My goal is to bridge **financial compliance discipline** with **technical threat detection and incident response** in a SOC, DFIR, or FinTech risk and security role.
 
