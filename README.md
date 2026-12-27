@@ -24,4 +24,9 @@ Currently working as a full-time **Intern (Junior Relationship Executive)** at *
 ---
 
 ### Portfolio Projects
- --- uploading soon
+1. **[Foundations Case Study: Equifax Breach & CIA Triad Analysis](./equifax-cia-triad-analysis.pdf)**  
+   A structured breakdown of the 2017 Equifax data breach, mapping attack vectors, CIA Triad impact, and FinTech-relevant preventive controls.
+2. **[Internal Security Audit: Botium Toys](./Botium_Toys_Security_Audit.pdf)**  
+   A risk assessment and controls compliance checklist evaluating administrative, technical, and physical safeguards against NIST CSF, PCI DSS, GDPR, and SOC standards.
+
+
