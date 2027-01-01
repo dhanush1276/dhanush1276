@@ -29,5 +29,6 @@ Currently working as a full-time **Intern (Junior Relationship Executive)** at *
    A structured breakdown of the 2017 Equifax data breach, mapping attack vectors, CIA Triad impact, and FinTech-relevant preventive controls.
 2. **[Internal Security Audit: Botium Toys](./Botium_Toys_Security_Audit.pdf)**  
    A risk assessment and controls compliance checklist evaluating administrative, technical, and physical safeguards against NIST CSF, PCI DSS, GDPR, and SOC standards.
-
+3. **[Cybersecurity Incident Report: DNS & ICMP Traffic Analysis](https://github.com/dhanush1276/dns-icmp-incident-report)**  
+   Analyzed `tcpdump` packet capture logs to troubleshoot a client website outage (`www.yummyrecipesforme.com`), isolating UDP port 53 DNS failures returning ICMP port-unreachable errors and outlining remediation steps.
 
